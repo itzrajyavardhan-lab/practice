@@ -1,0 +1,116 @@
+body{
+    margin-top: 0%;
+    margin-left: 0%;
+    margin-bottom: 0px;
+    margin-right: 0px;
+}
+
+.header{
+    height:100px;
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(140, 140, 243);
+    color: white;
+    text-align: center;   
+}
+
+.Bold{
+    font-family:'Ciston',sans-serif;
+    font-size: normal;
+    font-weight: bold;
+}
+
+#about{background-image:url("https://wallpapercave.com/black-myth-wukong-wallpapers");
+    height: 150px;
+    width: 90%;
+    border-radius: 10px;
+    border: 1px solid rgb(189, 189, 189);
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    margin: auto;
+    margin-top: 15px;
+    font-size: large;
+}
+
+#education{
+    height: 250px;
+    width: 90%;
+    border-radius: 10px;
+    background-color: rgb(222, 249, 255);
+    text-align: center;
+    margin: auto;
+}
+
+.edubox{
+    height: 40px;
+    width: 90%;
+    border-radius: 5px;
+    background-color: white;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    font-size: large;
+}
+
+#skills{
+    height: 250px;
+    width: 90%;
+    border-radius: 10px;
+    background-color: rgb(255, 204, 146);
+    text-align: center;
+    margin: auto;
+}
+
+.skillbox{
+    height: 40px;
+    width: 90%;
+    border-radius: 5px;
+    background-color: white;
+    margin: auto;
+    font-size: large;
+}
+
+#project{
+    height: 250px;
+    width: 90%;
+    border-radius: 10px;
+    background-color: rgb(164, 188, 238);
+    text-align: center;
+    margin: auto;
+}
+
+.projbox{
+    height: 40px;
+    width: 90%;
+    border-radius: 5px;
+    background-color: white;
+    margin: auto;
+    font-size: large;
+}
+
+#contact{
+    height: 250px;
+    width: 90%;
+    border-radius: 10px;
+    background-color: rgb(164, 238, 205);
+    text-align: center;
+    margin: auto;
+}
+
+.contbox{
+    height: 40px;
+    width: 90%;
+    border-radius: 5px;
+    background-color: white;
+    margin: auto;
+    font-size: large;
+}
+
+#footer{
+    height:30px;
+    width: 100%;
+    background-color: rgb(170, 170, 170);
+    color:black;
+    text-align: center;
+}
